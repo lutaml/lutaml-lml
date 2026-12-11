@@ -28,5 +28,5 @@ Gem::Specification.new do |spec|
   spec.require_paths = ["lib"]
   spec.required_ruby_version = ">= 3.2.0"
 
-  spec.add_dependency "lutaml-model", "~> 0.8.188" # carries lib/lutaml/lml (the subsume this alias forwards to)
+  spec.add_dependency "lutaml", "~> 0.12.0"
 end
